@@ -21,7 +21,7 @@ param(
     [int]$Seconds = 120,
     [string]$PortName = 'COM5',
     [int]$Baud = 115200,
-    [string]$Case = '小儿静脉输液（实机）',
+    [string]$Case = '静脉输液（实机）',
     [string[]]$Ask = @(),
     [string]$Out = '',
     [switch]$SkipUpload

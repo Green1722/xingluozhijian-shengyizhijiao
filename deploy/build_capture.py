@@ -52,7 +52,7 @@ def parse(log_path):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--log", type=Path, default=ROOT / ".run" / "serial.log")
-    parser.add_argument("--case", default="小儿静脉输液（实机 2026-11-26）")
+    parser.add_argument("--case", default="静脉输液（实机）")
     parser.add_argument("--out", type=Path, default=ROOT / "samples" / "board-capture.json")
     args = parser.parse_args()
 
