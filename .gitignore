@@ -6,3 +6,5 @@ __pycache__/
 .run/
 data/
 提交资料/
+*.mp4
+!docs/videos/*.mp4
